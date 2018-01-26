@@ -1,161 +1,23 @@
-Welcome to the jenny wiki!
-
-#### Features:
+Let's imagine we have a program with three features and various values for each feature.
 
 - Sex: ♀️, ♂️
 - Sport: 🏇, 🚴, 🚣, 🏊, ⛹️, ⛷
 - Mood: 😃, 😉, 😋, 😎, 🤐, 🤒, 😠, 😦, 😧, 😨, 😴, 😌
 
-
-#### Combinations:
+Jenny can generate combinations:
 
 ```
 $ ./jenny -n3 2 6 12
  1a 2d 3j 
  1b 2e 3i 
  1a 2a 3e 
- 1a 2b 3a 
- 1a 2c 3d 
- 1b 2f 3l 
- 1b 2b 3b 
- 1a 2e 3c 
- 1b 2c 3f 
- 1a 2f 3g 
- 1a 2c 3h 
- 1a 2e 3k 
- 1b 2a 3h 
- 1b 2d 3k 
- 1a 2a 3l 
- 1a 2b 3l 
- 1b 2d 3l 
- 1a 2f 3k 
- 1b 2a 3j 
- 1b 2b 3j 
- 1a 2c 3l 
- 1a 2d 3i 
- 1a 2e 3l 
- 1b 2f 3i 
- 1b 2a 3i 
- 1a 2b 3i 
- 1a 2c 3i 
- 1b 2d 3h 
- 1b 2e 3h 
- 1b 2f 3h 
- 1a 2a 3k 
- 1a 2b 3h 
- 1b 2c 3j 
- 1b 2d 3g 
- 1a 2e 3g 
- 1a 2f 3j 
- 1a 2a 3g 
- 1b 2b 3g 
- 1b 2c 3g 
- 1a 2d 3f 
- 1b 2e 3f 
- 1a 2f 3f 
- 1b 2a 3a 
- 1a 2a 3b 
- 1b 2b 3c 
- 1b 2b 3d 
- 1b 2c 3e 
- 1a 2d 3e 
- 1a 2e 3e 
- 1a 2f 3e 
- 1a 2c 3k 
- 1b 2d 3d 
- 1b 2e 3d 
- 1a 2f 3d 
- 1a 2f 3a 
- 1a 2f 3b 
- 1a 2f 3c 
- 1a 2a 3f 
- 1a 2b 3f 
- 1b 2c 3c 
- 1b 2d 3c 
- 1a 2e 3j 
- 1b 2d 3a 
- 1a 2d 3b 
- 1a 2a 3c 
- 1a 2b 3e 
- 1b 2c 3b 
- 1b 2e 3b 
- 1b 2c 3a 
- 1a 2a 3d 
- 1a 2b 3k 
- 1b 2e 3a 
- 1b 2a 3b 
- 1b 2e 3l 
- 1b 2e 3k 
- 1b 2e 3j 
- 1b 2e 3g 
- 1b 2e 3e 
- 1b 2f 3j 
- 1b 2e 3c 
- 1a 2a 3a 
- 1b 2f 3c 
- 1a 2d 3l 
- 1b 2f 3a 
- 1a 2d 3k 
- 1b 2d 3j 
- 1a 2d 3h 
- 1b 2d 3i 
- 1a 2d 3g 
- 1b 2d 3f 
- 1a 2f 3l 
- 1b 2d 3e 
- 1a 2d 3d 
- 1b 2f 3k 
- 1a 2d 3c 
- 1b 2f 3f 
- 1a 2e 3f 
- 1b 2d 3b 
- 1a 2d 3a 
- 1b 2f 3e 
- 1a 2f 3h 
- 1b 2c 3l 
- 1a 2c 3j 
- 1b 2c 3k 
- 1a 2c 3g 
- 1b 2c 3i 
- 1a 2c 3f 
- 1b 2c 3h 
- 1a 2c 3e 
- 1b 2c 3d 
- 1a 2c 3c 
- 1b 2f 3g 
- 1a 2c 3b 
- 1b 2f 3d 
- 1a 2c 3a 
- 1b 2f 3b 
- 1a 2e 3a 
- 1b 2b 3l 
- 1a 2b 3j 
- 1b 2b 3k 
- 1a 2b 3g 
- 1b 2b 3i 
- 1a 2e 3i 
- 1b 2b 3h 
- 1a 2e 3d 
- 1b 2b 3f 
- 1b 2a 3k 
- 1a 2b 3d 
- 1b 2a 3g 
- 1a 2b 3c 
- 1b 2a 3f 
- 1a 2b 3b 
- 1b 2a 3e 
- 1a 2a 3j 
- 1a 2a 3i 
- 1b 2b 3e 
- 1a 2a 3h 
- 1b 2b 3a 
- 1a 2e 3h 
- 1b 2a 3l 
- 1a 2e 3b 
- 1b 2a 3d 
+ ...
+ 
  1a 2f 3i 
  1b 2a 3c 
 ```
+where 3 is a number of features in combination, 2, 6 and 12 are numbers of possible values for the appropriate feature. Total number of possible combinations is 144.
+
 
 ```
 $ cat jenny.sed
