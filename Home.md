@@ -1,7 +1,6 @@
 Let's imagine we have a program with three features and various values for each feature:
 
 - Sex: ♀️, ♂️
-- Sport: 🏇, 🚴, 🚣, 🏊, ⛹️, ⛷
 - Weather: 🌧, ⛈, 🌩, ☀️, 🌤, 🌥
 - Mood: 😃, 😉, 😋, 😎, 🤐, 🤒, 😠, 😦, 😧, 😨, 😴, 😌
 
